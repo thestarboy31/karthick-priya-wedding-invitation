@@ -9,11 +9,11 @@
 <meta name="theme-color" content="#fbe3dc">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Jost:wght@300;400&display=swap">
 <style>
-:root{color-scheme:only light;--cream:#fff7ef;--blush:#fbe3dc;--peach:#fbd9c4;--sage:#9db79d;--lilac:#e6dcf0;--gold:#b98b49;--goldl:#e3c68f;--rose:#c4706a;--ink:#4a2a35;--soft:#8a6f70;
+:root{color-scheme:only light;--cream:#fff7ef;--blush:#fbe3dc;--peach:#fbd9c4;--sage:#9db79d;--lilac:#e6dcf0;--gold:#94702f;--goldl:#e3c68f;--rose:#b04f4a;--ink:#3a1f29;--soft:#5e3f47;
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 *{box-sizing:border-box;margin:0}
 html{height:100%}
-body{min-height:100%;color:var(--ink);font-family:Jost,system-ui,sans-serif;font-weight:300;text-align:center;
+body{min-height:100%;color:var(--ink);font-family:Jost,system-ui,sans-serif;font-weight:400;text-align:center;
 background:var(--blush)}
 .bg{position:fixed;inset:0;z-index:-1;background:linear-gradient(180deg,var(--cream),var(--blush) 55%,var(--peach))}
 .blob{position:fixed;border-radius:50%;filter:blur(60px);opacity:.55;pointer-events:none;z-index:0}
@@ -38,7 +38,7 @@ background:linear-gradient(180deg,#fff3ea,#fbdcd2 60%,#f9cdb9)}
 .open .dl{transform:translateX(-102%)}.open .dr{transform:translateX(102%)}
 .intro{position:fixed;inset:0;z-index:6;display:grid;place-content:center;justify-items:center;gap:26px;border:0;background:none;cursor:pointer;font:inherit;color:var(--soft);transition:opacity .6s .15s}
 .open .intro{opacity:0;pointer-events:none}
-.top{font-size:11px;letter-spacing:.4em;text-transform:uppercase}
+.top{font-size:12px;font-weight:400;letter-spacing:.4em;padding-left:.4em;text-transform:uppercase}
 .sealbox{position:relative;width:230px;height:230px;display:grid;place-items:center}
 .halo{position:absolute;inset:0;border-radius:50%;border:1px dashed var(--gold);animation:spin 40s linear infinite}
 .halo.two{inset:14px;border:1px solid var(--goldl);animation:none}
@@ -63,32 +63,33 @@ animation:pulse 3.2s ease-in-out infinite;transition:transform .6s}
 .card>*{opacity:0;transform:translateY(16px);transition:opacity .9s,transform .9s}
 .open .card>*{opacity:1;transform:none}
 .card>*:nth-child(1){transition-delay:1.3s}.card>*:nth-child(2){transition-delay:1.5s}.card>*:nth-child(3){transition-delay:1.7s}.card>*:nth-child(4){transition-delay:1.9s}.card>*:nth-child(5){transition-delay:2.1s}.card>*:nth-child(n+6){transition-delay:2.3s}
-.small{font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--soft);line-height:1.9}
+.small{font-size:12px;font-weight:400;letter-spacing:.22em;padding-left:.22em;text-transform:uppercase;color:var(--soft);line-height:1.9}
 .names{font-size:clamp(48px,15vw,64px);line-height:1;font-weight:400;color:var(--ink)}
 .names em{display:block;font-size:.4em;color:var(--rose);margin:8px 0}
-.quote{font-size:19px;font-style:italic;line-height:1.5;color:var(--soft);max-width:300px}
+.quote{font-size:21px;font-weight:500;font-style:italic;line-height:1.5;color:var(--soft);max-width:300px}
 .rule{width:44px;height:1px;background:var(--gold)}
-.lbl{font-size:10px;letter-spacing:.35em;color:var(--soft);margin-top:10px}
+.lbl{font-size:11px;font-weight:400;letter-spacing:.3em;padding-left:.3em;color:var(--soft);margin-top:10px}
 
 .marriage{width:100%;padding:44px 22px 30px;border-radius:150px 150px 18px 18px;border:1px solid var(--gold);display:grid;gap:4px;justify-items:center;
 background:linear-gradient(170deg,#fffaf5,#fde6da 70%,#fbd7c4);box-shadow:0 0 0 5px rgba(255,247,239,.9),0 0 0 6px var(--goldl),0 18px 40px rgba(196,112,106,.18)}
-.marriage .tag{font-size:11px;letter-spacing:.4em;color:var(--rose);text-transform:uppercase}
+.marriage .tag{font-size:12px;font-weight:400;letter-spacing:.4em;padding-left:.4em;color:var(--rose);text-transform:uppercase}
 .marriage h2{font:italic 400 34px "Cormorant Garamond",Georgia,serif;color:var(--ink)}
-.bigday{font:400 92px/1 "Cormorant Garamond",Georgia,serif;color:var(--rose);margin:4px 0}
-.mo{font-size:13px;letter-spacing:.3em;text-transform:uppercase}
-.tm{font:400 26px "Cormorant Garamond",Georgia,serif;margin-top:6px}
+.bigday{font:500 92px/1 "Cormorant Garamond",Georgia,serif;color:var(--rose);margin:4px 0}
+.bigday sup{font-size:.3em;font-weight:500;position:relative;top:-1.3em;vertical-align:baseline;line-height:0;margin:0 -.8em 0 .06em}
+.mo{font-size:14px;font-weight:400;letter-spacing:.25em;padding-left:.25em;text-transform:uppercase}
+.tm{font:500 28px "Cormorant Garamond",Georgia,serif;margin-top:6px}
 
 .recep{display:grid;gap:4px;justify-items:center;padding:18px 0}
 .recep h3{font:italic 400 24px "Cormorant Garamond",Georgia,serif;color:var(--gold)}
-.recep .d{font:400 22px "Cormorant Garamond",Georgia,serif}
+.recep .d{font:500 24px "Cormorant Garamond",Georgia,serif}
 
-.venue{font-size:17px;letter-spacing:.2em;font-weight:400}
+.venue{font-size:17px;letter-spacing:.2em;padding-left:.2em;font-weight:500}
 .ev{display:grid;gap:6px;justify-items:center;width:100%}
 a{color:var(--rose);text-decoration:none;font-size:11px;letter-spacing:.3em;text-transform:uppercase;border-bottom:1px solid var(--rose);padding-bottom:3px}
 .mapbtn{display:inline-block;padding:14px 28px;border-radius:999px;border:0;color:#fff7ef;font-weight:400;letter-spacing:.25em;background:linear-gradient(135deg,#dc8b7e,#c4706a 50%,#a14d5b);box-shadow:0 8px 22px rgba(196,112,106,.45),inset 0 0 0 1px rgba(255,255,255,.35)}
 .cd{display:flex;gap:16px;justify-content:center}
 .cd div{min-width:52px;padding:10px 0;border-radius:12px;background:rgba(255,255,255,.6);border:1px solid var(--goldl)}
-.cd b{display:block;font:400 30px "Cormorant Garamond",Georgia,serif}.cd span{font-size:9px;letter-spacing:.3em;color:var(--soft)}
+.cd b{display:block;font:400 30px "Cormorant Garamond",Georgia,serif}.cd span{font-size:10px;font-weight:400;letter-spacing:.25em;padding-left:.25em;color:var(--soft)}
 .foot{display:grid;gap:6px;justify-items:center;margin-top:6px}
 @media (prefers-reduced-motion:reduce){.petals i,.wax,.halo,.tap,.wax::after{animation:none}}
 </style>
@@ -118,16 +119,17 @@ a{color:var(--rose);text-decoration:none;font-size:11px;letter-spacing:.3em;text
     <div class="marriage">
       <p class="tag">The Main Event</p>
       <h2>Marriage</h2>
-      <p class="bigday">20</p>
-      <p class="mo">January 2027 · <span id="wd2"></span></p>
+      <p class="bigday">20<sup>th</sup></p>
+      <p class="mo">January 2027</p>
+      <p class="mo" id="wd2" style="margin-top:3px;color:var(--rose)"></p>
       <p class="lbl">TIME</p>
       <p class="tm">6:00 – 7:30 AM</p>
     </div>
 
     <div class="recep">
       <h3>Reception</h3>
-      <p class="d">19 January 2027 · <span id="wd1"></span></p>
-      <p class="small">The evening before · 6:00 PM onwards</p>
+      <p class="d">19th January 2027</p>
+      <p class="small"><span id="wd1"></span> · 6:00 PM onwards</p>
     </div>
 
     <div class="rule"></div>
