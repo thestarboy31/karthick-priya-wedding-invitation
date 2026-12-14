@@ -7,10 +7,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="only light">
 <meta name="theme-color" content="#fbe3dc">
+<meta name="description" content="Marriage on 20 January 2027, 6:00 AM · Reception on 19 January, 6:00 PM · Padmavathi Kalyana Mantapa, Madanayakanahalli, Karnataka.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Karthick &amp; Priya | Wedding Invitation">
 <meta property="og:description" content="Marriage on 20 January 2027, 6:00 AM · Reception on 19 January, 6:00 PM. Tap to open your invitation.">
-<meta property="og:image" content="https://YOUR-SITE-URL/og-image.jpg">
+<meta property="og:image" content="https://thestarboy31.github.io/karthick-priya-wedding-invitation/og-image.jpg">
+<meta property="og:url" content="https://thestarboy31.github.io/karthick-priya-wedding-invitation/">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -20,24 +22,26 @@
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 *{box-sizing:border-box;margin:0}
 html{height:100%}
+html:not(.done),html:not(.done) body{overflow:hidden}
 body{min-height:100%;color:var(--ink);font-family:Jost,system-ui,sans-serif;font-weight:400;text-align:center;
 background:var(--blush)}
 .bg{position:fixed;inset:0;z-index:-1;background:linear-gradient(180deg,var(--cream),var(--blush) 55%,var(--peach))}
-.blob{position:fixed;border-radius:50%;filter:blur(60px);opacity:.55;pointer-events:none;z-index:0}
-.b1{width:260px;height:260px;background:var(--lilac);top:-60px;left:-80px}
-.b2{width:280px;height:280px;background:#d6e8d3;bottom:10%;right:-110px}
-.b3{width:220px;height:220px;background:#ffd2bf;top:45%;left:-100px}
+.blob{position:fixed;border-radius:50%;pointer-events:none;z-index:0}
+.b1{width:400px;height:400px;background:radial-gradient(closest-side,rgba(230,220,240,.9),rgba(230,220,240,0));top:-150px;left:-160px}
+.b2{width:420px;height:420px;background:radial-gradient(closest-side,rgba(214,232,211,.9),rgba(214,232,211,0));bottom:-40px;right:-190px}
+.b3{width:340px;height:340px;background:radial-gradient(closest-side,rgba(255,210,191,.75),rgba(255,210,191,0));top:38%;left:-170px}
 body::before{content:"";position:fixed;inset:12px;border:1px solid var(--goldl);pointer-events:none;z-index:2}
 body::after{content:"";position:fixed;inset:18px;border:1px solid var(--goldl);opacity:.5;pointer-events:none;z-index:2}
 .serif{font-family:"Cormorant Garamond",Georgia,serif}
 .stage{position:relative;max-width:420px;min-height:100vh;margin:auto;display:grid;place-items:center;padding:56px 30px}
 .petals{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:1;opacity:0;transition:opacity 2s 3s}
 body.open .petals{opacity:1}
-.petals i{position:absolute;top:-20px;width:9px;height:13px;border-radius:80% 0 80% 0;opacity:.6;animation:fall linear infinite}
+.petals i{position:absolute;top:-20px;width:9px;height:13px;border-radius:80% 0 80% 0;opacity:.6;animation:fall linear infinite;animation-play-state:paused}
+.open .petals i{animation-play-state:running}
 @keyframes fall{to{transform:translate(40px,105vh) rotate(540deg)}}
 
 /* letter opening: one continuous timeline (0 to ~3.2s) */
-.intro{position:fixed;inset:0;z-index:6;display:grid;place-content:center;justify-items:center;gap:26px;border:0;cursor:pointer;font:inherit;color:var(--soft);background:linear-gradient(180deg,var(--cream),var(--blush) 55%,var(--peach))}
+.intro{touch-action:none;position:fixed;inset:0;z-index:6;display:grid;place-content:center;justify-items:center;gap:26px;border:0;cursor:pointer;font:inherit;color:var(--soft);background:linear-gradient(180deg,var(--cream),var(--blush) 55%,var(--peach))}
 .open .intro{pointer-events:none;animation:fadeout .7s ease 2.5s forwards}
 @keyframes fadeout{to{opacity:0;visibility:hidden}}
 .top,.tap{transition:opacity .5s}
@@ -50,21 +54,26 @@ body.open .petals{opacity:1}
 @keyframes float{50%{transform:translateY(-8px)}}
 .scene{padding:34px 0;animation:float 4s ease-in-out infinite}
 .open .scene{animation-play-state:paused}
-.env{position:relative;width:min(320px,78vw);aspect-ratio:3/2;perspective:900px;will-change:transform}
+.env{position:relative;width:min(320px,78vw);aspect-ratio:3/2;perspective:900px}
 .open .env{animation:zoom 1.05s cubic-bezier(.65,0,.25,1) 1.95s forwards}
 @keyframes zoom{to{transform:translateY(157%) scale(2.7)}}
 .back,.pocket,.flap,.letter{position:absolute}
-.back{inset:0;border-radius:6px;background:#eeb9a7;box-shadow:0 22px 40px rgba(160,80,80,.28)}
+.back{inset:0;border-radius:6px;background:#eeb9a7;box-shadow:0 16px 30px rgba(160,80,80,.26)}
 .letter{left:7%;right:7%;top:5%;height:90%;z-index:1;background:#fffaf3;border:1px solid var(--goldl);border-radius:4px;display:grid;place-content:center;justify-items:center;gap:7px;text-align:center}
 .open .letter{animation:rise .9s cubic-bezier(.4,0,.2,1) .95s forwards}
 @keyframes rise{to{transform:translateY(-64%)}}
 .letter small{font-size:9px;font-weight:400;letter-spacing:.3em;padding-left:.3em;text-transform:uppercase;color:var(--soft)}
 .letter b{font:italic 500 27px/1.1 "Cormorant Garamond",Georgia,serif;color:var(--ink)}
 .letter i{width:30px;height:1px;background:var(--gold)}
-.pocket{inset:0;z-index:2;border-radius:6px;background:linear-gradient(165deg,#fbd3c4,#f2b3a1);clip-path:polygon(0 0,50% 56%,100% 0,100% 100%,0 100%)}
-.flap{left:0;top:0;width:100%;height:60%;z-index:3;transform-origin:top;background:linear-gradient(180deg,#f8c9b9,#e9a592);clip-path:polygon(0 0,100% 0,50% 100%)}
-.open .flap{animation:flip .85s cubic-bezier(.5,0,.2,1) .25s forwards}
-@keyframes flip{0%{transform:rotateX(0);z-index:3}49%{z-index:3}50%{z-index:0}100%{transform:rotateX(180deg);z-index:0}}
+.back{z-index:0}
+.pocket{left:0;top:0;width:100%;height:100%;z-index:2;display:block}
+.flap{left:0;top:0;width:100%;height:60%;transform-origin:top;display:block}
+.flapa{z-index:3}
+.flapb{z-index:0;visibility:hidden}
+.open .flapa{animation:flipa .45s cubic-bezier(.45,0,.9,.7) .25s both}
+.open .flapb{animation:flipb .45s cubic-bezier(.1,.3,.55,1) .7s both}
+@keyframes flipa{0%{transform:rotateX(0)}99%{transform:rotateX(90deg);visibility:visible}100%{transform:rotateX(90deg);visibility:hidden}}
+@keyframes flipb{0%{transform:rotateX(90deg);visibility:hidden}1%{transform:rotateX(90deg);visibility:visible}100%{transform:rotateX(180deg);visibility:visible}}
 .seal2{position:absolute;left:50%;top:60%;width:68px;height:68px;margin:-34px 0 0 -34px;z-index:4;border-radius:50%;display:grid;place-items:center;color:#fff4ea;font:500 24px "Cormorant Garamond",Georgia,serif;background:radial-gradient(circle at 32% 28%,#f0b5a6,#cf7d73 52%,#a14d5b);box-shadow:0 6px 14px rgba(161,77,91,.45),0 0 0 4px #d9877d,inset 0 0 0 3px rgba(255,255,255,.2);animation:pulse 3s ease-in-out infinite}
 .seal2::before{content:"";position:absolute;inset:8px;border-radius:50%;border:1px dashed rgba(255,244,234,.75)}
 .seal2 small{font-size:10px;color:#ffe3d6}
@@ -117,8 +126,9 @@ a{color:var(--rose);text-decoration:none;font-size:11px;letter-spacing:.3em;text
   <div class="scene"><div class="env">
     <div class="back"></div>
     <div class="letter"><small>You are invited</small><i></i><b>Karthick &amp; Priya</b><i></i><small>Wedding</small></div>
-    <div class="pocket"></div>
-    <div class="flap"></div>
+    <svg class="pocket" viewBox="0 0 300 200" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="pg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbd3c4"/><stop offset="1" stop-color="#f2b3a1"/></linearGradient></defs><polygon points="0,0 150,112 300,0 300,200 0,200" fill="url(#pg)"/></svg>
+    <svg class="flap flapa" viewBox="0 0 300 120" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="fg1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f8c9b9"/><stop offset="1" stop-color="#e9a592"/></linearGradient></defs><polygon points="0,0 300,0 150,120" fill="url(#fg1)"/></svg>
+    <svg class="flap flapb" viewBox="0 0 300 120" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="fg2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f8c9b9"/><stop offset="1" stop-color="#e9a592"/></linearGradient></defs><polygon points="0,0 300,0 150,120" fill="url(#fg2)"/></svg>
     <div class="seal2"><span>K<small>♥</small>P</span></div>
   </div></div>
   <p class="tap">Tap the seal to open</p>
@@ -178,7 +188,7 @@ document.querySelectorAll("#cd b").forEach((e,i)=>e.textContent=String(v[i]).pad
 tick();setInterval(tick,1000);
 const cols=["#f4b6a6","#f9d3a8","#b9d0b4","#d9c6ea","#f1a5a0"];
 const p=$("petals");for(let i=0;i<16;i++){const e=document.createElement("i");e.style.left=Math.random()*100+"%";e.style.background=cols[i%cols.length];e.style.animationDuration=(9+Math.random()*9)+"s";e.style.animationDelay=(-Math.random()*14)+"s";p.appendChild(e)}
-$("seal").addEventListener("click",()=>{document.body.classList.add("open");$("stage").classList.add("open");window.scrollTo(0,0)});
+$("seal").addEventListener("click",()=>{document.body.classList.add("open");$("stage").classList.add("open");setTimeout(()=>document.documentElement.classList.add("done"),3400)});
 </script>
 </body>
 </html>
