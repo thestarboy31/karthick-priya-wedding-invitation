@@ -181,7 +181,7 @@ const $=id=>document.getElementById(id);
 const wd=s=>new Intl.DateTimeFormat("en-GB",{weekday:"long",timeZone:"Asia/Kolkata"}).format(new Date(s));
 $("wd1").textContent=wd("2027-01-19T18:00:00+05:30");
 $("wd2").textContent=wd("2027-01-20T06:00:00+05:30");
-$("cal").href="https://calendar.google.com/calendar/render?action=TEMPLATE&text="+encodeURIComponent("Karthick & Priya – Wedding")+"&dates=20270120T060000/20270120T073000&ctz=Asia/Kolkata&location="+encodeURIComponent("Padmavathi Kalyana Mantapa, Madanayakanahalli, Karnataka")+"&details="+encodeURIComponent("Marriage 6:00–7:30 AM. Reception the evening before, 19 Jan, from 6 PM.");
+$("cal").href="https://calendar.google.com/calendar/render?action=TEMPLATE&text="+encodeURIComponent("Karthick & Priya – Wedding")+"&dates=20270120T060000/20270120T073000&ctz=Asia/Kolkata&location="+encodeURIComponent("Padmavathi Kalyana Mantapa, Madanayakanahalli, Bengaluru, Karnataka")+"&details="+encodeURIComponent("Marriage 6:00–7:30 AM. Reception the evening before, 19 Jan, from 6 PM.");
 const target=new Date("2027-01-20T06:00:00+05:30");
 function tick(){let s=Math.max(0,Math.floor((target-new Date())/1000));const v=[Math.floor(s/86400),Math.floor(s%86400/3600),Math.floor(s%3600/60),s%60];
 document.querySelectorAll("#cd b").forEach((e,i)=>e.textContent=String(v[i]).padStart(2,"0"))}
